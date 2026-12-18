@@ -1,0 +1,190 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "miyaz_dev",
+      "profilePic": "/assets/Profile_pic1.jpeg",
+      "image": "/assets/Post_image1.png",
+      "caption": "First step towards building my Instagram clone 🚀 #developer #reactjs",
+      "likes": 124,
+      "isLiked": false,
+      "location": "Chennai, India",
+      "timestamp": "2026-02-16T10:30:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "code_master",
+          "text": "Looks awesome! 🔥",
+          "timestamp": "2026-02-16T11:00:00Z"
+        },
+        {
+          "id": 2,
+          "username": "tech_girl",
+          "text": "Keep going 💪",
+          "timestamp": "2026-02-16T11:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "username": "travel_with_anu",
+      "profilePic": "/assets/Profile_pic2.jpeg",
+      "image": "/assets/Post_image2.png",
+      "caption": "Nature never goes out of style 🌿",
+      "likes": 542,
+      "isLiked": true,
+      "location": "Ooty, India",
+      "timestamp": "2026-02-15T08:20:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "wanderer",
+          "text": "Beautiful view 😍",
+          "timestamp": "2026-02-15T09:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "username": "fitness_freak",
+      "profilePic": "/assets/Profile_pic3.jpeg",
+      "image": "/assets/Post_image3.png",
+      "caption": "No pain, no gain 💯 #fitness #gym",
+      "likes": 899,
+      "isLiked": false,
+      "location": "Bangalore, India",
+      "timestamp": "2026-02-14T18:45:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "strong_boy",
+          "text": "Motivation 💪",
+          "timestamp": "2026-02-14T19:10:00Z"
+        },
+        {
+          "id": 2,
+          "username": "fit_life",
+          "text": "Respect 🔥",
+          "timestamp": "2026-02-14T19:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "username": "foodie_diaries",
+      "profilePic": "/assets/Profile_pic4.jpeg",
+      "image": "/assets/Post_image4.png",
+      "caption": "Life is better with pizza 🍕",
+      "likes": 321,
+      "isLiked": true,
+      "location": "Mumbai, India",
+      "timestamp": "2026-02-13T13:10:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "pizza_lover",
+          "text": "Yummy 😋",
+          "timestamp": "2026-02-13T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "username": "sunset_clicks",
+      "profilePic": "/assets/Profile_pic5.jpeg",
+      "image": "/assets/Post_image5.png",
+      "caption": "Chasing sunsets 🌇",
+      "likes": 678,
+      "isLiked": false,
+      "location": "Pondicherry, India",
+      "timestamp": "2026-02-12T17:30:00Z",
+      "comments": []
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "MiyazU",
+    "profilePic": "/assets/Profile_pic1.jpeg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "miyaz_dev",
+      "profilePic": "/assets/Profile_pic1.jpeg"
+    },
+    {
+      "id": "2",
+      "username": "travel_with_anu",
+      "profilePic": "/assets/Profile_pic2.jpeg"
+    },
+    {
+      "id": "3",
+      "username": "fitness_freak",
+      "profilePic": "/assets/Profile_pic3.jpeg"
+    },
+    {
+      "id": "4",
+      "username": "foodie_diaries",
+      "profilePic": "/assets/Profile_pic4.jpeg"
+    },
+    {
+      "id": "5",
+      "username": "sunset_clicks",
+      "profilePic": "/assets/Profile_pic5.jpeg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "miyaz_dev",
+      "profilePic": "/assets/Profile_pic1.jpeg",
+      "image": "/assets/Story1.png"
+    },
+    {
+      "id": "2",
+      "username": "travel_with_anu",
+      "profilePic": "/assets/Profile_pic2.jpeg",
+      "image": "/assets/Story2.png"
+    },
+    {
+      "id": "3",
+      "username": "fitness_freak",
+      "profilePic": "/assets/Profile_pic3.jpeg",
+      "image": "/assets/Story3.png"
+    },
+    {
+      "id": "4",
+      "username": "foodie_diaries",
+      "profilePic": "/assets/Profile_pic4.jpeg",
+      "image": "/assets/Story4.png"
+    },
+    {
+      "id": "5",
+      "username": "sunset_clicks",
+      "profilePic": "/assets/Profile_pic5.jpeg",
+      "image": "/assets/Story5.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "miyaz_dev"
+    },
+    {
+      "id": "3",
+      "username": "fitness_freak"
+    },
+    {
+      "id": "4",
+      "username": "foodie_diaries"
+    },
+    {
+      "id": "5",
+      "username": "sunset_clicks"
+    },
+    {
+      "id": "2",
+      "username": "travel_with_anu"
+    }
+  ]
+}
